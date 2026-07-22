@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# Downloaded / large / reproducible data
+data/raw/
+
+# Results are reproducible via src/benchmark.py; keep the repo light.
+# (Comment this out if you want to commit a specific results snapshot.)
+# results/*.json
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Editors
+.vscode/
+.idea/
